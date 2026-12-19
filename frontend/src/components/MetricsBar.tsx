@@ -19,7 +19,7 @@ export function MetricsBar({ metrics }: Props) {
     },
     { label: "Vải thừa", value: metrics ? `${metrics.waste_area_m2} m²` : "—" },
     { label: "Khe min", value: metrics ? `${metrics.min_gap_mm} mm` : "—" },
-    { label: "Thời gian", value: metrics ? `${metrics.runtime_ms} ms` : "—" },
+    { label: "Thời gian", value: metrics ? `${(metrics.runtime_ms / 1000).toFixed(3)} s` : "—" },
     {
       label: "Vi phạm",
       value: metrics ? metrics.violations : "—",
