@@ -38,7 +38,7 @@
 
 ### Giao diện Demo thực tế (`set_000008.json` — 10 bộ, 320 mảnh, 76.11% độ phủ, 0 vi phạm)
 
-![DREAM Lab Nesting Studio Demo](assets/demo-ui.png)
+![DREAM Lab Nesting Studio Demo](assets/demo-ui.JPG)
 
 ---
 
